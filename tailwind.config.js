@@ -6,6 +6,10 @@ export default {
   ],
   theme: {
     extend: {
+      backgroundImage:
+      {
+        'working-img' : "url('/service1.webp')"
+      },
       fontFamily: {
         primary: ["Poppins", "sans-serif"],
          secondary: ["Syne", "sans-serif"],

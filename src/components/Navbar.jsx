@@ -91,16 +91,22 @@ const Navbar = () => {
                 className={`text-white ${activeSection === 'about' ? 'isActive' : ''}`}
                 >About Us</motion.a>
              </li>
-             
-             <li>
-                <a href="#pricing"
+
+            <li>
+                <motion.a
+                whileHover={{scale: 1.1}}
+                whileTap={{scale: 0.9}} 
+                 href="#pricing"
                     onClick={(e) => {
                         e.preventDefault();
                         handleCloseMenu();
+                        handleScrollTo('pricing');
                         }}
-                className={`text-white ${activeSection === 'pricing' ? 'isActive' : ''}`}
-                >Pricing</a>
+                className={`text-white ${activeSection === 'about' ? 'isActive' : ''}`}
+                >Pricing</motion.a>
              </li>
+             
+
 
              <li>
                 <a href="#testimonial"
